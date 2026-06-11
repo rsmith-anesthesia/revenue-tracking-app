@@ -1,0 +1,16 @@
+{
+  "name": "Revenue Tracker",
+  "short_name": "Revenue",
+  "description": "Track clinical work and revenue",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
